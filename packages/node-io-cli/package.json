@@ -5,7 +5,7 @@
   "main": "dist/src/index.js",
   "scripts": {
     "test": "jest --coverage --config=jest.config.ts",
-    "build": "rm -rf ./dist && tsc",
+    "build": "npm run cli:rm && tsc",
     "lint": "eslint ./ --ext .ts",
     "pub": "npm publish",
     "cli:tree": "ts-node src/bin/cli.ts tree ./ --deep 5 --dir-exclude 'node_modules|git'",
