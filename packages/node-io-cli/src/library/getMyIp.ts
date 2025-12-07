@@ -1,5 +1,4 @@
-import fetch from "node-fetch";
-
+import { fetch } from "undici";
 /**
  * 获取当前网络的IP
  * @author alan 
@@ -7,12 +6,16 @@ import fetch from "node-fetch";
  */
 export async function getMyIp(timeout?: number): Promise<Array<GetMyIpItem>> {
   const services: Array<string> = [
+    "https://4.ipw.cn",
+    "https://6.ipw.cn",
+    "https://test.ipw.cn",
     "https://icanhazip.com",
     "https://ifconfig.me/all.json",
-    "https://api.ipify.org",
+    // "https://api.ipify.org",
     "https://ipinfo.io/ip",
     "https://ipecho.net/plain",
-    "https://alanwei.azurewebsites.net/api/tool/ip"
+    "https://alanwei.azurewebsites.net/api/tool/ip",
+    "https://ip.me",
   ];
 
   const list: Array<GetMyIpItem> = [];
@@ -31,7 +34,7 @@ export async function getMyIp(timeout?: number): Promise<Array<GetMyIpItem>> {
 }
 
 function req(url: string, timeout: number): Promise<string> {
-  return new Promise((resolve, reject) => {
+  return new Promise((resolve) => {
     let resolved = false;
     fetch(url, {
       headers: {

@@ -15,7 +15,7 @@ export type HumanSizeDef = {
  * @date 2021-12-14
  */
 export const humanSize: HumanSizeDef = function (size: HumanSizeParams): HumanSizeResult {
-  for (let uz of humanSize.SIZE_UNITS) {
+  for (const uz of humanSize.SIZE_UNITS) {
     if (size > uz.size) {
       const result: HumanSizeResult = {
         size: parseFloat((size / uz.size).toFixed(2)),

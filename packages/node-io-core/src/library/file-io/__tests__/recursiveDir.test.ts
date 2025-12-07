@@ -2,10 +2,6 @@ import path from "path";
 import { recursiveDir } from "../recursiveDir";
 
 describe("recursiveDir.test", () => {
-  beforeEach(() => {
-  });
-  afterEach(() => {
-  });
   test("递归当前目录_正确返回", () => {
     const root = process.cwd();
     const files = recursiveDir(root, {

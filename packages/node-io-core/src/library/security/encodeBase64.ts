@@ -1,6 +1,3 @@
-export type EncodeBase64Params = {}
-export interface EncodeBase64Result { }
-
 /**
  * 编码base64
  * 

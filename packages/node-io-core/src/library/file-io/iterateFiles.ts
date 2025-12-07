@@ -45,7 +45,7 @@ export function* iterateFiles(rootDir: string, options: IterateFileOptions = {})
   const filter: IterateFileFilter = typeof options.filter === "function" ? options.filter : _ => true;
 
   yield* (function* iterate(dir: string): IterateFileResult {
-    for (let item of fs.readdirSync(dir, { encoding: "utf-8" })) {
+    for (const item of fs.readdirSync(dir, { encoding: "utf-8" })) {
       const fullPath = path.join(dir, item);
       const result: FileInformation = getFileInfo(rootDir, fullPath, fs.statSync(fullPath));
       if (filter(result)) {

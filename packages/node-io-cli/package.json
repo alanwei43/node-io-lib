@@ -1,6 +1,6 @@
 {
   "name": "node-io-cli",
-  "version": "1.0.31",
+  "version": "1.0.32",
   "description": "NodeJS IO Library",
   "main": "dist/src/index.js",
   "scripts": {
@@ -16,7 +16,9 @@
     "cli:base64": "ts-node src/bin/cli.ts base64 hello",
     "cli:concat": "ts-node src/bin/cli.ts concat src temp/concat.txt -f",
     "cli:version": "ts-node src/bin/cli.ts version",
-    "cli:ip": "ts-node src/bin/cli.ts ip"
+    "cli:ip": "ts-node src/bin/cli.ts ip",
+    "cli:tidy": "ts-node src/bin/cli.ts tidy-repeat D:\\fnOS\\sync\\Data\\Photos\\FromAliyunPan --trash D:\\temporary --folders D:\\temporary\\backup\\pictures --dry",
+    "cli:tidy-help": "ts-node src/bin/cli.ts tidy-repeat --help"
   },
   "bin": {
     "node-io": "dist/src/bin/cli.js",
@@ -42,14 +44,13 @@
   },
   "dependencies": {
     "colors": "1.4.0",
-    "node-fetch": "^2.6.1",
-    "node-io-core": "^1.0.31",
+    "node-io-core": "^1.0.34",
+    "undici": "^7.16.0",
     "yargs": "^16.2.0"
   },
   "devDependencies": {
     "@types/jest": "^27.0.3",
     "@types/node": "^16.11.12",
-    "@types/node-fetch": "^2.6.1",
     "@typescript-eslint/eslint-plugin": "^5.7.0",
     "@typescript-eslint/parser": "^5.7.0",
     "eslint": "^8.4.1",

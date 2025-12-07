@@ -103,5 +103,5 @@ dist
 # TernJS port file
 .tern-port
 
-temp/*
-!temp/README.md
+packages/node-io-cli/temp
+!packages/node-io-cli/temp/README.md
